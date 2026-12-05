@@ -3,7 +3,7 @@ const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQBHVMXXMBmIUmP
 
 // Optional event details. Update these when date and venue are confirmed.
 const EVENT_DATE = "TO BE ANNOUNCED";
-const EVENT_LOCATION = "TO BE ANNOUNCED";
+const EVENT_LOCATION = "TORINO - BUNKER";
 
 document.getElementById("event-date").textContent = EVENT_DATE;
 document.getElementById("event-location").textContent = EVENT_LOCATION;

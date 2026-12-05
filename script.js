@@ -2,7 +2,7 @@
 const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQBHVMXXMBmIUmPfEOUQ_CwesXpA8A_CusnE7EiiEiqDOFblH2Nj9-i6tt2HohwyU2vUaikSbdk-WGF/pub?gid=0&single=true&output=csv";
 
 // Optional event details. Update these when date and venue are confirmed.
-const EVENT_DATE = "TO BE ANNOUNCED";
+const EVENT_DATE = "TBD";
 const EVENT_LOCATION = "TORINO - BUNKER";
 
 document.getElementById("event-date").textContent = EVENT_DATE;

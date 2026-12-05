@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="DETUNE — independent music event. Line-up, artists and sounds.">
+  <title>DETUNE. — Music Session</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topline">
+      <span>INDEPENDENT MUSIC EVENT</span>
+      <span class="topline-right">MILANO / ITALY</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> SOUND · PEOPLE · FREQUENCIES</div>
+      <h1>DETUNE<span class="dot">.</span></h1>
+      <p class="intro">A night outside the ordinary frequency.</p>
+      <div class="event-meta">
+        <div><span class="meta-label">DATE</span><span class="meta-value" id="event-date">TO BE ANNOUNCED</span></div>
+        <div><span class="meta-label">LOCATION</span><span class="meta-value" id="event-location">TO BE ANNOUNCED</span></div>
+      </div>
+    </section>
+
+    <section class="lineup-section">
+      <div class="section-heading">
+        <h2>LINE-UP</h2>
+        <span class="section-note" id="artist-count">LOADING ARTISTS</span>
+      </div>
+      <div id="lineup" class="lineup" aria-live="polite">
+        <div class="loading"><span class="loader"></span> LOADING FREQUENCIES</div>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <footer>
+      <span>DETUNE<span class="dot">.</span></span>
+      <span>MORE SOON — STAY TUNED</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
